@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Partie CLIP : données et résultats (trop lourds pour GitHub)
+donnees/
+resultats/
+*.pt
+*.npz
